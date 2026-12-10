@@ -30,11 +30,12 @@ public class MyQueue<T> {
     }
 
     public T dequeue() {
-        if (head == null) throw new NoSuchElementException("antrian kosong");
-        T v = head.value;
-        head = head.next;
-        size--;
-        return v;
+    if (head == null) throw new NoSuchElementException("antrian kosong");
+    T v = head.value;
+    head = head.next;
+    if (head == null) tail = null;
+    size--;
+    return v;
     }
 
     /** Isi antrian dari depan ke belakang. */
