@@ -1,13 +1,12 @@
 package toko;
 
-import toko.ds.MyHashMap;
-import toko.ds.MyMap;
-import toko.sort.Sorter;
-
 import java.util.Arrays;
 import java.util.Comparator;
 import java.util.List;
 import java.util.NoSuchElementException;
+import toko.ds.MyHashMap;
+import toko.ds.MyMap;
+import toko.sort.Sorter;
 
 /** Katalog barang, diindeks per SKU. */
 public class Catalog {
@@ -24,7 +23,7 @@ public class Catalog {
     }
 
     public boolean remove(String sku) {
-        return items.remove(sku) == null;
+        return items.remove(sku) != null;
     }
 
     public int size() {
