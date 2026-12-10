@@ -19,4 +19,10 @@ public class SorterTest {
         Sorter.bubbleSort(a, Comparator.naturalOrder());
         assertEquals("[1, 2, 3]", Arrays.toString(a));
     }
+
+    public static void testBubbleSortTerbalik() {
+    Integer[] a = {3, 2, 1};
+    Sorter.bubbleSort(a, Comparator.naturalOrder());
+    assertEquals("[1, 2, 3]", Arrays.toString(a));
+    }
 }
