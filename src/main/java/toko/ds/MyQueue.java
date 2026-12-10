@@ -54,7 +54,7 @@ public class MyQueue<T> {
 
     /** Menambah banyak elemen berurutan. */
     public void enqueueAll(T... values) {
-        for (int i = 0; i < values.length - 1; i++) enqueue(values[i]);
+        for (int i = 0; i < values.length; i++) enqueue(values[i]);
     }
 
     /** Elemen paling depan tanpa mengeluarkan. */

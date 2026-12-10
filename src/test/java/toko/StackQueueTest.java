@@ -28,4 +28,13 @@ public class StackQueueTest {
         assertEquals("a", q.dequeue());
         assertEquals("b", q.dequeue());
     }
+
+    public static void testEnqueueAllSemuaMasuk() {
+    MyQueue<Integer> q = new MyQueue<>();
+    q.enqueueAll(1, 2, 3);
+    assertEquals(3, q.size());
+    assertEquals(1, q.dequeue());
+    assertEquals(2, q.dequeue());
+    assertEquals(3, q.dequeue());
+    }
 }
